@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jan's Curated Essentials — Flare-Day Shop | Microscopic Colitis & Me</title>
+<meta name="description" content="Jan's own curated Amazon list of things that actually help on flare days — drinks, food, comfort, and accessories, picked by someone living with MC and BAM every day." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F5EFE3;
+    --cream-card:#FBF8F1;
+    --cream-alt:#EDE4D2;
+    --plum:#2E2240;
+    --plum-muted:#5E5680;
+    --plum-border:rgba(46,34,64,0.14);
+    --rust:#B3502B;
+    --rust-dark:#9A4224;
+    --teal:#24514F;
+    --teal-light:#3F7472;
+    --ochre:#E7A35E;
+    --ochre-tint:rgba(231,163,94,0.16);
+    --teal-tint:rgba(63,116,114,0.08);
+    --white:#fff;
+    --radius-pill:999px;
+    --radius-card:22px;
+    --shadow-soft:0 20px 45px -25px rgba(46,34,64,0.35);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--plum);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  :focus-visible{outline:3px solid var(--teal-light);outline-offset:3px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,239,227,0.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--plum-border);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 32px;max-width:1180px;margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand-mark{
+    width:44px;height:44px;border-radius:14px;background:var(--plum);
+    color:var(--cream);display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:14px;letter-spacing:0.02em;flex-shrink:0;
+  }
+  .brand-text{line-height:1.2;}
+  .brand-text .top{font-weight:700;font-size:16px;color:var(--plum);}
+  .brand-text .sub{font-size:12.5px;color:var(--plum-muted);}
+  .header-actions{display:flex;align-items:center;gap:18px;}
+  .back-link{
+    font-size:14px;font-weight:600;color:var(--plum-muted);
+    display:flex;align-items:center;gap:6px;
+  }
+  .back-link:hover{color:var(--teal);}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 22px;border-radius:var(--radius-pill);
+    font-weight:700;font-size:14.5px;white-space:nowrap;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    border:none;cursor:pointer;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-rust{background:var(--rust);color:var(--white);box-shadow:0 12px 24px -12px rgba(179,80,43,0.55);}
+  .btn-rust:hover{background:var(--rust-dark);}
+  .btn-teal{background:var(--teal);color:var(--white);box-shadow:0 12px 24px -12px rgba(36,81,79,0.5);}
+  .btn-teal:hover{background:#1b3d3b;}
+  .btn-ghost{background:transparent;color:var(--plum);border:1.5px solid var(--plum-border);}
+  .btn-ghost:hover{border-color:var(--plum);}
+  .btn-sm{padding:9px 18px;font-size:13.5px;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:72px 0 56px;}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-size:13px;font-weight:700;letter-spacing:0.12em;
+    color:var(--rust);text-transform:uppercase;margin-bottom:18px;
+  }
+  .eyebrow::before{content:'';width:22px;height:2px;background:var(--rust);}
+  h1{
+    font-size:clamp(38px,5.2vw,64px);
+    font-weight:800;line-height:1.06;letter-spacing:-0.02em;
+    margin:0 0 22px;color:var(--plum);max-width:15ch;
+  }
+  h1 .accent{color:var(--teal-light);}
+  .hero-sub{
+    font-size:18px;color:var(--plum-muted);max-width:52ch;margin:0 0 30px;
+  }
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:20px;}
+  .hero-note{
+    display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--plum-muted);
+  }
+  .hero-note .dot{width:7px;height:7px;border-radius:50%;background:var(--teal-light);flex-shrink:0;}
+
+  /* honest banner */
+  .honest-banner{
+    background:var(--cream-card);border:1px solid var(--plum-border);
+    border-radius:var(--radius-card);padding:22px 26px;
+    display:flex;gap:16px;align-items:flex-start;margin-top:40px;
+    box-shadow:var(--shadow-soft);
+  }
+  .honest-banner .icon{
+    width:38px;height:38px;border-radius:12px;background:var(--ochre-tint);
+    color:var(--rust);display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;font-size:18px;
+  }
+  .honest-banner p{margin:0;font-size:14.5px;color:var(--plum-muted);}
+  .honest-banner strong{color:var(--plum);}
+
+  /* ---------- Category nav ---------- */
+  .cat-nav{
+    display:flex;gap:10px;flex-wrap:wrap;padding:28px 0 8px;
+    border-top:1px solid var(--plum-border);margin-top:56px;
+  }
+  .cat-nav a{
+    font-size:13.5px;font-weight:600;color:var(--plum-muted);
+    padding:9px 16px;border-radius:var(--radius-pill);border:1.5px solid var(--plum-border);
+    transition:all .15s ease;
+  }
+  .cat-nav a:hover{border-color:var(--teal-light);color:var(--teal);background:var(--teal-tint);}
+
+  /* ---------- Category sections ---------- */
+  .category{padding:64px 0;border-top:1px solid var(--plum-border);scroll-margin-top:90px;}
+  .cat-head{
+    display:flex;justify-content:space-between;align-items:flex-end;
+    gap:24px;margin-bottom:34px;flex-wrap:wrap;
+  }
+  .cat-head-left{display:flex;align-items:center;gap:16px;}
+  .cat-icon{
+    width:56px;height:56px;border-radius:16px;
+    display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;
+  }
+  .cat-title{font-size:28px;font-weight:800;margin:0 0 4px;letter-spacing:-0.01em;}
+  .cat-desc{font-size:15px;color:var(--plum-muted);margin:0;max-width:46ch;}
+
+  .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .product-card{
+    background:var(--cream-card);border:1px solid var(--plum-border);
+    border-radius:var(--radius-card);padding:24px;
+    display:flex;flex-direction:column;gap:14px;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-soft);}
+  .product-thumb{
+    width:100%;aspect-ratio:4/3;border-radius:14px;
+    display:flex;align-items:center;justify-content:center;font-size:40px;
+    overflow:hidden;
+  }
+  .product-thumb img{
+    width:100%;height:100%;object-fit:contain;padding:10px;
+  }
+  .product-name{font-size:16px;font-weight:700;margin:0;color:var(--plum);}
+  .product-blurb{font-size:13.5px;color:var(--plum-muted);margin:0;flex-grow:1;}
+  .product-foot{display:flex;justify-content:flex-end;align-items:center;margin-top:4px;}
+  .product-tag{
+    font-size:11.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;
+    color:var(--teal);background:var(--teal-tint);padding:5px 10px;border-radius:var(--radius-pill);
+  }
+  .product-link{font-size:13.5px;font-weight:700;color:var(--rust);display:flex;align-items:center;gap:4px;}
+  .product-link:hover{color:var(--rust-dark);}
+
+  .cat-cta{margin-top:28px;}
+
+  /* placeholder marker */
+  .sample-flag{
+    font-size:10.5px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+    color:var(--plum-muted);opacity:0.65;
+  }
+
+  /* ---------- More coming ---------- */
+  .more-strip{
+    border-top:1px solid var(--plum-border);
+    padding:56px 0;text-align:center;
+  }
+  .more-strip h3{font-size:24px;font-weight:800;margin:0 0 10px;}
+  .more-strip p{font-size:15px;color:var(--plum-muted);max-width:48ch;margin:0 auto 26px;}
+
+  /* ---------- Final CTA ---------- */
+  .final-cta{
+    background:var(--plum);color:var(--cream);border-radius:32px;
+    padding:56px 48px;margin:24px 0 72px;text-align:center;
+    background-image:radial-gradient(circle at 20% 20%, rgba(231,163,94,0.16), transparent 55%),
+                      radial-gradient(circle at 80% 80%, rgba(63,116,114,0.28), transparent 55%);
+  }
+  .final-cta h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin:0 0 14px;letter-spacing:-0.01em;}
+  .final-cta p{font-size:16px;color:rgba(255,255,255,0.72);max-width:50ch;margin:0 auto 28px;}
+  .final-cta .btn-rust{box-shadow:0 16px 32px -16px rgba(179,80,43,0.7);}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--plum-border);padding:44px 0 40px;}
+  .footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;}
+  .footer-brand .brand{margin-bottom:10px;}
+  .footer-note{font-size:13px;color:var(--plum-muted);max-width:60ch;line-height:1.6;}
+  .footer-links{display:flex;gap:22px;flex-wrap:wrap;}
+  .footer-links a{font-size:13.5px;font-weight:600;color:var(--plum-muted);}
+  .footer-links a:hover{color:var(--teal);}
+  .disclosure{
+    margin-top:28px;padding-top:24px;border-top:1px solid var(--plum-border);
+    font-size:12px;color:var(--plum-muted);opacity:0.85;line-height:1.6;
+  }
+
+  @media (max-width:900px){
+    .card-grid{grid-template-columns:repeat(2,1fr);}
+    .header-actions .back-link{display:none;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px;}
+    .header-inner{padding:14px 20px;}
+    .card-grid{grid-template-columns:1fr;}
+    .hero{padding:48px 0 40px;}
+    .cat-head{align-items:flex-start;}
+    .final-cta{padding:40px 26px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; scroll-behavior:auto !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="https://mlc-and-me.higgsfield.app/" class="brand" aria-label="Microscopic Colitis & Me home">
+      <div class="brand-mark">MLC</div>
+      <div class="brand-text">
+        <div class="top">Jan's Curated Essentials</div>
+        <div class="sub">A shop from Microscopic Colitis & Me</div>
+      </div>
+    </a>
+    <div class="header-actions">
+      <a class="back-link" href="https://mlc-and-me.higgsfield.app/">← Back to the main site</a>
+      <a class="btn btn-rust btn-sm" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">Shop the full list</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Curated by someone who actually lives with this</div>
+    <h1>Things that help on <span class="accent">flare days</span> — picked by me, not an algorithm.</h1>
+    <p class="hero-sub">
+      This is my real, ongoing Amazon list — the drinks, food, comfort items and everyday extras I actually reach for
+      when MC or BAM is running the show. I add to it as I find things worth sharing.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-rust" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
+      <a class="btn btn-ghost" href="#drink">Browse by category</a>
+    </div>
+    <div class="hero-note"><span class="dot"></span> Updated regularly — new items get added as I try them.</div>
+
+    <div class="honest-banner">
+      <div class="icon">i</div>
+      <p>
+        <strong>Heads up:</strong> this page links out to my Amazon Storefront list, "Jan's Curated Essentials."
+        I'm not a doctor and this isn't medical advice — it's simply what's worked for me. As an Amazon Associate
+        I earn from qualifying purchases, at no extra cost to you.
+      </p>
+    </div>
+  </section>
+
+  <nav class="cat-nav" aria-label="Shop categories">
+    <a href="#drink">Drink</a>
+    <a href="#eat">Eat</a>
+    <a href="#comfort">Health &amp; comfort</a>
+    <a href="#accessories">Accessories</a>
+  </nav>
+
+  <!-- DRINK -->
+  <section class="category" id="drink">
+    <div class="cat-head">
+      <div class="cat-head-left">
+        <div class="cat-icon" style="background:var(--teal-tint);">🥤</div>
+        <div>
+          <h2 class="cat-title">Drink</h2>
+          <p class="cat-desc">Hydration and gut-kind drinks for the days when plain water isn't cutting it.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-grid" data-category="drink"></div>
+    <div class="cat-cta">
+      <a class="btn btn-teal btn-sm" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">See all drinks on the list →</a>
+    </div>
+  </section>
+
+  <!-- EAT -->
+  <section class="category" id="eat">
+    <div class="cat-head">
+      <div class="cat-head-left">
+        <div class="cat-icon" style="background:var(--ochre-tint);">🥣</div>
+        <div>
+          <h2 class="cat-title">Eat</h2>
+          <p class="cat-desc">Gentle, low-fibre-friendly food staples I keep stocked for flare weeks.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-grid" data-category="eat"></div>
+    <div class="cat-cta">
+      <a class="btn btn-teal btn-sm" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">See all food items on the list →</a>
+    </div>
+  </section>
+
+  <!-- HEALTH & COMFORT -->
+  <section class="category" id="comfort">
+    <div class="cat-head">
+      <div class="cat-head-left">
+        <div class="cat-icon" style="background:rgba(179,80,43,0.12);">🩹</div>
+        <div>
+          <h2 class="cat-title">Health &amp; comfort</h2>
+          <p class="cat-desc">Supplements, heat, and small comforts for getting through a rough day.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-grid" data-category="comfort"></div>
+    <div class="cat-cta">
+      <a class="btn btn-teal btn-sm" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">See all comfort items on the list →</a>
+    </div>
+  </section>
+
+  <!-- ACCESSORIES -->
+  <section class="category" id="accessories">
+    <div class="cat-head">
+      <div class="cat-head-left">
+        <div class="cat-icon" style="background:var(--teal-tint);">🎒</div>
+        <div>
+          <h2 class="cat-title">Accessories</h2>
+          <p class="cat-desc">The practical, out-and-about kit that makes flare days easier to navigate.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-grid" data-category="accessories"></div>
+    <div class="cat-cta">
+      <a class="btn btn-teal btn-sm" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">See all accessories on the list →</a>
+    </div>
+  </section>
+
+  <section class="more-strip">
+    <h3>There's more on the full list</h3>
+    <p>I add new finds to "Jan's Curated Essentials" regularly — the full Amazon list always has the latest.</p>
+    <a class="btn btn-rust" href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">View the complete list on Amazon →</a>
+  </section>
+
+  <section class="final-cta">
+    <h2>New to MC or BAM?</h2>
+    <p>Start with the free flare-day guide — the same practical steps I wish someone had handed me on day one.</p>
+    <a class="btn btn-rust" href="https://mlc-and-me.higgsfield.app/#guide">Get the free guide →</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="https://mlc-and-me.higgsfield.app/" class="brand">
+          <div class="brand-mark">MLC</div>
+          <div class="brand-text">
+            <div class="top">Microscopic Colitis &amp; Me</div>
+            <div class="sub">Calm guidance for MC &amp; BAM</div>
+          </div>
+        </a>
+        <p class="footer-note">Jan's Curated Essentials is a personal Amazon list, updated as I find things worth sharing with people living with MC and BAM.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://mlc-and-me.higgsfield.app/">Main site</a>
+        <a href="https://mlc-and-me.higgsfield.app/#resources">Resources</a>
+        <a href="https://mlc-and-me.higgsfield.app/#faq">FAQ</a>
+        <a href="https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist" target="_blank" rel="noopener sponsored">Shop on Amazon</a>
+      </div>
+    </div>
+    <div class="disclosure">
+      As an Amazon Associate, Jan / Microscopic Colitis &amp; Me earns from qualifying purchases made through links on this page,
+      at no extra cost to you. Product selection reflects personal experience and is not medical advice — always check
+      with your own doctor or dietitian before changing your diet or supplements.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ---------------------------------------------------------------
+  // EDIT ME: add or update products here. Each item needs a
+  // category that matches one of: drink, eat, comfort, accessories
+  // "link" is optional — if left as AMAZON_LIST_URL it points to the
+  // full list; paste a direct Amazon product link once you have one.
+  // "icon" is any emoji — swap for a photo later if you want.
+  // ---------------------------------------------------------------
+  const AMAZON_LIST_URL = "https://www.amazon.co.uk/shop/sedgysminimedoggiedevotion/list/1A2JJ0MM6GW94?ref_=aipsflist";
+
+  const PRODUCTS = [
+    // ---- DRINK ----
+    { category: "drink", icon: "🧂", image: "images/baja-gold-mineral-sea-salt.jpg", name: "Baja Gold Mineral Sea Salt", blurb: "Elevated minerals, naturally less sodium. A pinch in water daily helps with hydration and electrolyte balance during flares.", link: "https://amzn.to/3SKexUU" },
+    { category: "drink", icon: "☕", image: "images/dandelion-coffee-substitute.jpg", name: "Dandelion Coffee (Tea/Coffee Substitute)", blurb: "A great coffee alternative without the caffeine.", link: "https://amzn.to/4wIktfg" },
+    { category: "drink", icon: "🌿", image: "images/roasted-dandelion-root.jpg", name: "Roasted Dandelion Root", blurb: "Caffeine-free. Infuse with hot water and steep a few minutes for a delicious drink.", link: "https://amzn.to/4ga0SPX" },
+    { category: "drink", icon: "🍋", image: "images/taka-turmeric-ginger-lemon-tea.jpg", name: "Taka Turmeric Organic Lemon Ginger Tea", blurb: "Turmeric, ginger, lemon peel, rose hip, coconut, fenugreek and black pepper. Caffeine-free, plastic-free bags.", link: "https://amzn.to/4gaFl9X" },
+    { category: "drink", icon: "🟤", image: "images/ceylon-cinnamon-powder.jpg", name: "Premium Ceylon Cinnamon Powder", blurb: "\"True cinnamon\" — calcium, iron, manganese, anti-inflammatory. Add a pinch to your dandelion root.", link: "https://amzn.to/4c3epGF" },
+    { category: "drink", icon: "🟡", image: "images/turmeric-powder.jpg", name: "Turmeric Powder", blurb: "Anti-inflammatory, antioxidant, vitamins C/E/K. Add a tiny pinch to dandelion root and cinnamon.", link: "https://amzn.to/4g9YcBT" },
+    { category: "drink", icon: "🥥", image: "images/coconut-water-100.jpg", name: "Coconut Water (100%)", blurb: "Naturally occurring electrolytes for clean, crisp refreshment that's easy to sip during a flare.", link: "https://amzn.to/4zlnzIq" },
+    { category: "drink", icon: "🥥", image: "images/100-coconuts-pure-coconut-water.jpg", name: "100 Coconuts Pure Coconut Water", blurb: "Vegan, gluten-free, fat-free, non-GMO. Sustainably sourced, canned, naturally hydrating.", link: "https://amzn.to/4gvgqgi" },
+    { category: "drink", icon: "☕", image: "images/prewetts-chicory-drink.jpg", name: "PREWETTS Roasted Instant Chicory Drink", blurb: "Organic, caffeine-free, gluten-free coffee alternative. A glug of lactose-free milk and you wouldn't know.", link: "https://amzn.to/4wHKICr" },
+    { category: "drink", icon: "🍚", image: "images/organic-brown-rice-drink.jpg", name: "Organic Brown Rice Drink", blurb: "Naturally sweet. Dairy, lactose and gluten free.", link: "https://amzn.to/4qox31q" },
+    { category: "drink", icon: "🍺", image: "images/crabbies-ginger-beer.jpg", name: "Crabbie's Original Alcoholic Ginger Beer", blurb: "Steeped with ginger for 6 weeks, naturally gluten free. Gut-soothing ginger — best avoided when actually in a flare.", link: "https://amzn.to/45FGVKR" },
+
+    // ---- EAT ----
+    { category: "eat", icon: "🌽", image: "images/go-free-corn-flakes.jpg", name: "Go Free Gluten Free Corn Flakes", blurb: "Gluten free and fortified with vitamins and minerals.", link: "https://amzn.to/4grr7QU" },
+    { category: "eat", icon: "🍘", image: "images/good-thins-crackers.jpg", name: "Nabisco Good Thins, Simply Salt Rice Crackers", blurb: "Certified gluten-free, non-GMO, no high-fructose corn syrup or artificial colours. Great for snacking.", link: "https://amzn.to/3U63VjD" },
+    { category: "eat", icon: "🍝", image: "images/rummo-gluten-free-linguine.jpg", name: "Rummo Gluten Free Linguine No.13", blurb: "Corn and brown rice pasta, tastes just like the real thing. Boiled with pink Himalayan salt, EVOO and a tsp of chicken broth.", link: "https://amzn.to/4xgHoiI" },
+    { category: "eat", icon: "🫘", image: "images/biona-black-beans.jpg", name: "Biona Organic Black Beans", blurb: "Less insoluble fibre and more soluble fibre than chickpeas, kidney beans, butter beans or lentils.", link: "https://amzn.to/4cTcOn0" },
+    { category: "eat", icon: "🍲", image: "images/freja-bone-broth.jpg", name: "Chicken Bone Broth Powder", blurb: "100% pure free-range chicken. 18g protein and 13g collagen per serving, plus electrolytes and minerals — no sugar or additives.", link: "https://amzn.to/4g73YnU" },
+    { category: "eat", icon: "🫒", image: "images/filippo-berio-olive-oil.jpg", name: "Olive Oil", blurb: "Rich in monounsaturated fats, antioxidants and vitamins E &amp; K. A gentle, well-tolerated fat that supports the gut barrier.", link: "https://amzn.to/4quXcvG" },
+    { category: "eat", icon: "🥣", image: "images/cream-of-rice.jpg", name: "Cream of Rice Gluten Free Hot Cereal", blurb: "Fat free, dairy free, gluten free, cholesterol free, sodium free. Good source of iron — add a splash of EVOO.", link: "https://amzn.to/4x64yYY" },
+
+    // ---- HEALTH & COMFORT ----
+    { category: "comfort", icon: "💊", image: "images/vitamin-d3-k2.jpg", name: "Vitamin D3 &amp; K2", blurb: "Bone health and immune support — D3 for immunity and bones, K2 to help direct calcium to bone rather than arteries. Vegetarian and allergen free.", link: "https://amzn.to/45IdAPV" },
+    { category: "comfort", icon: "🧂", image: "images/himalayan-rose-coarse-salt.jpg", name: "Himalayan Rose Coarse Pink Salt", blurb: "Unrefined, raw salt with no additives or chemicals. Full of minerals including potassium, iron and magnesium.", link: "https://amzn.to/4gJe8Ly" },
+    { category: "comfort", icon: "🧂", image: "images/himalayan-pink-salt-fine.jpg", name: "Himalayan Pink Salt — Fine Grain", blurb: "Packed with over 80 minerals and trace elements.", link: "https://amzn.to/4ghVrgE" },
+
+    // ---- ACCESSORIES ----
+    { category: "accessories", icon: "🍵", image: "images/stainless-steel-tea-strainer.jpg", name: "Stainless Steel Tea Strainer", blurb: "304 stainless steel, for loose tea. Perfect for dandelion root, Ceylon cinnamon and turmeric.", link: "https://amzn.to/4zqpgo9" },
+    { category: "accessories", icon: "🖐️", image: "images/rechargeable-hand-warmers.jpg", name: "Rechargeable Hand Warmers", blurb: "One of Jan's MLC secondary conditions is Raynaud's — these help prevent those icy white fingers.", link: "https://amzn.to/4gpgvlw" },
+    { category: "accessories", icon: "🧦", image: "images/heated-socks.jpg", name: "Heated Socks", blurb: "If Raynaud's is one of your secondary symptoms too, these are perfect for keeping your tootsies warm and cosy.", link: "https://amzn.to/4zJk4Mi" },
+    { category: "accessories", icon: "🔥", image: "images/rechargeable-hot-water-bottle.jpg", name: "Rechargeable Electric Hot Water Bottle", blurb: "Retains heat up to 6 hours. Great as a hand warmer or heat pad — place across your stomach when the pain hits. Very soothing.", link: "https://amzn.to/4gkX0dJ" },
+  ];
+
+  const iconBg = { drink: "var(--teal-tint)", eat: "var(--ochre-tint)", comfort: "rgba(179,80,43,0.1)", accessories: "var(--teal-tint)" };
+
+  document.querySelectorAll(".card-grid").forEach(grid => {
+    const cat = grid.dataset.category;
+    const items = PRODUCTS.filter(p => p.category === cat);
+    grid.innerHTML = items.map(p => `
+      <div class="product-card">
+        <div class="product-thumb" style="background:${iconBg[cat]}">
+          ${p.image
+            ? `<img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.parentElement.innerHTML='${p.icon}'">`
+            : p.icon}
+        </div>
+        <p class="product-name">${p.name}</p>
+        <p class="product-blurb">${p.blurb}</p>
+        <div class="product-foot">
+          <a class="product-link" href="${p.link}" target="_blank" rel="noopener sponsored">View on Amazon →</a>
+        </div>
+      </div>
+    `).join("");
+  });
+</script>
+
+</body>
+</html>
